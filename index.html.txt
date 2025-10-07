@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For My Cutuu 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff0f6;
+      --card:#ffd7e6;
+      --accent:#ff7fbf;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 8px 30px rgba(233,30,99,0.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100vh; font-family: "Montserrat", sans-serif;
+      background: radial-gradient(circle at 10% 10%, #fff5fb 0%, var(--bg) 40%), linear-gradient(180deg,#fff 0,#fff0f6 100%);
+      display:flex; align-items:center; justify-content:center; padding:30px;
+    }
+
+    .card{
+      width:100%; max-width:920px; border-radius:28px; padding:28px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.85), var(--card));
+      box-shadow: var(--shadow);
+      display:grid; grid-template-columns: 420px 1fr; gap:18px; align-items:center;
+    }
+
+    /* left: photo + hearts */
+    .left{
+      position:relative; height:420px; border-radius:18px; overflow:hidden;
+      background: linear-gradient(135deg,#ffeff8,#fff6f9);
+      display:flex; align-items:center; justify-content:center;
+    }
+    .photo{
+      width:86%; height:86%; border-radius:18px; overflow:hidden; display:flex; align-items:center; justify-content:center;
+      background: url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder') center/cover no-repeat;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border:6px solid rgba(255,255,255,0.45);
+      transform: translateY(0);
+      transition: transform .6s cubic-bezier(.2,.9,.3,1);
+    }
+    .left:hover .photo{ transform: translateY(-8px) rotate(-1deg); }
+
+    /* floating hearts */
+    .heart{
+      position:absolute; width:44px; height:44px; opacity:.95;
+      animation: float 4s infinite;
+    }
+    .h1{ left:10%; top:12%; transform: rotate(-10deg); animation-duration:5s }
+    .h2{ right:8%; bottom:14%; transform: rotate(12deg); animation-duration:4.2s }
+    .h3{ left:22%; bottom:8%; transform: rotate(-6deg); width:30px; height:30px; animation-duration:3.6s }
+    @keyframes float{
+      0%{ transform: translateY(0) scale(1) }
+      50%{ transform: translateY(-12px) scale(1.05) }
+      100%{ transform: translateY(0) scale(1) }
+    }
+
+    /* right: message */
+    .right{ padding:14px 6px; }
+    h1{ margin:0; font-family:"Kalam",cursive; font-size:36px; color:#ff1f8b; letter-spacing:0.6px; }
+    p.lead{ margin:8px 0 18px; color:#6b3045; font-size:16px; line-height:1.45 }
+    .typewriter{ display:inline-block; color:#ff3b90; font-weight:700; font-family:"Kalam"; font-size:20px; }
+
+    .cta-row{ display:flex; gap:12px; flex-wrap:wrap; align-items:center }
+    .btn{
+      background:linear-gradient(180deg,var(--accent),#ff3b90);
+      color:white; border:none; padding:10px 14px; border-radius:14px; font-weight:600; cursor:pointer;
+      box-shadow: 0 8px 20px rgba(255,63,145,0.18); transition: transform .14s;
+    }
+    .btn:active{ transform: translateY(2px) }
+
+    .small{ background:var(--glass); color:#6b3045; padding:8px 12px; border-radius:12px; backdrop-filter: blur(6px); border:1px solid rgba(255,255,255,0.6) }
+
+    .notes{ margin-top:18px; font-size:13px; color:#7a435b }
+
+    /* confetti icon animation */
+    .confetti{ display:inline-block; margin-left:8px; transform-origin:center; animation: pop 1.8s infinite; }
+    @keyframes pop{ 0%{transform:scale(1)} 50%{transform:scale(1.12) rotate(6deg)} 100%{transform:scale(1)} }
+
+    /* responsive */
+    @media (max-width:880px){
+      .card{ grid-template-columns: 1fr; padding:18px }
+      .left{ height:300px }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" role="main" aria-label="For my cutuu - cute page">
+    <div class="left">
+      <div class="photo" id="photo" title="Replace this image with your photo"></div>
+
+      <!-- SVG hearts (no external images) -->
+      <svg class="heart h1" viewBox="0 0 24 24" fill="#ff6fb0" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 21s-7.5-4.73-9.2-7.09C1.1 11.96 2.3 6.5 6.6 6.5c2.2 0 3.4 1.5 4.4 2.6.99-1.1 2.2-2.6 4.4-2.6 4.31 0 5.5 5.46 3.8 7.41C19.5 16.27 12 21 12 21z"/>
+      </svg>
+      <svg class="heart h2" viewBox="0 0 24 24" fill="#ff9fc9" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 21s-7.5-4.73-9.2-7.09C1.1 11.96 2.3 6.5 6.6 6.5c2.2 0 3.4 1.5 4.4 2.6.99-1.1 2.2-2.6 4.4-2.6 4.31 0 5.5 5.46 3.8 7.41C19.5 16.27 12 21 12 21z"/>
+      </svg>
+      <svg class="heart h3" viewBox="0 0 24 24" fill="#ffbfdc" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 21s-7.5-4.73-9.2-7.09C1.1 11.96 2.3 6.5 6.6 6.5c2.2 0 3.4 1.5 4.4 2.6.99-1.1 2.2-2.6 4.4-2.6 4.31 0 5.5 5.46 3.8 7.41C19.5 16.27 12 21 12 21z"/>
+      </svg>
+    </div>
+
+    <div class="right">
+      <h1>For my <span style="font-size:42px">Cutuu</span> 💕</h1>
+      <p class="lead">Hi <span id="nameText" class="typewriter">Saksham</span> — ye chhota sa page maine teri smile ke liye banaya. Tu jab khush hota hai, toh mera din bhi bright ho jata hai ✨</p>
+
+      <div class="cta-row">
+        <button class="btn" id="playBtn">Play Surprise 🎵</button>
+        <button class="small" id="changePhoto">Change Photo</button>
+        <button class="small" id="editName">Edit Name</button>
+        <button class="small" id="shareBtn">Share Link</button>
+      </div>
+
+      <div class="notes">
+        Tip: Click <strong>Edit Name</strong> to put their name, and <strong>Change Photo</strong> to upload your own image. Use <em>Share Link</em> to copy the page URL after you upload to Vercel/GitHub.
+        <span class="confetti">🎉</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- hidden audio -->
+  <audio id="bgm" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_7b2f1b8b6a.mp3?filename=cute-bubble-44212.mp3" type="audio/mpeg">
+    <!-- replace source with your uploaded music file -->
+  </audio>
+
+  <input type="file" id="photoInput" accept="image/*" style="display:none" />
+
+  <script>
+    // defaults
+    const photoEl = document.getElementById('photo');
+    const photoInput = document.getElementById('photoInput');
+    const nameText = document.getElementById('nameText');
+    const playBtn = document.getElementById('playBtn');
+    const changePhoto = document.getElementById('changePhoto');
+    const editName = document.getElementById('editName');
+    const shareBtn = document.getElementById('shareBtn');
+    const bgm = document.getElementById('bgm');
+
+    // Play / pause music
+    playBtn.addEventListener('click', () => {
+      if(bgm.paused){ bgm.play(); playBtn.textContent = 'Pause 🎵'; }
+      else { bgm.pause(); playBtn.textContent = 'Play Surprise 🎵'; }
+    });
+
+    // upload photo
+    changePhoto.addEventListener('click', () => photoInput.click());
+    photoInput.addEventListener('change', e => {
+      const file = e.target.files[0];
+      if(!file) return;
+      const url = URL.createObjectURL(file);
+      photoEl.style.backgroundImage = `url('${url}')`;
+    });
+
+    // edit name
+    editName.addEventListener('click', () => {
+      const n = prompt('Enter the name to show (example: "My Cutuu")', nameText.textContent);
+      if(n) nameText.textContent = n;
+    });
+
+    // share (copy current location)
+    shareBtn.addEventListener('click', async () => {
+      try{
+        await navigator.clipboard.writeText(location.href);
+        shareBtn.textContent = 'Link Copied ✅';
+        setTimeout(()=> shareBtn.textContent = 'Share Link',2000);
+      }catch(e){
+        alert('Unable to copy. You can share the page URL from the address bar after deployment.');
+      }
+    });
+
+    // small animation: typewriter look (simple)
+    (function typeAnim(){
+      const base = nameText.textContent;
+      nameText.textContent = '';
+      let i=0;
+      const t = setInterval(()=> {
+        nameText.textContent += base.charAt(i);
+        i++;
+        if(i>base.length) clearInterval(t);
+      }, 80);
+    })();
+  </script>
+</body>
+</html>
+
+
